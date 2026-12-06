@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <radialGradient id="outerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="52%" stop-color="#10D98B" stop-opacity="0.34"/>
+      <stop offset="76%" stop-color="#10D98B" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#10D98B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="iconBg" x1="64" y1="64" x2="448" y2="448" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#151922"/>
+      <stop offset="55%" stop-color="#0E1117"/>
+      <stop offset="100%" stop-color="#090B10"/>
+    </linearGradient>
+    <linearGradient id="glassSheen" x1="80" y1="64" x2="290" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rimGrad" x1="72" y1="72" x2="440" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5AF5B8"/>
+      <stop offset="50%" stop-color="#10D98B"/>
+      <stop offset="100%" stop-color="#2CE89E"/>
+    </linearGradient>
+    <radialGradient id="wheelGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4DF7B5" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#10D98B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10D98B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wheelFill" x1="249.89" y1="148.59" x2="249.89" y2="188.18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DFFD0"/>
+      <stop offset="50%" stop-color="#2AF0A4"/>
+      <stop offset="100%" stop-color="#10D98B"/>
+    </linearGradient>
+    <clipPath id="iconClip">
+      <rect x="64" y="64" width="384" height="384" rx="94"/>
+    </clipPath>
+  </defs>
+
+  <circle cx="256" cy="256" r="248" fill="url(#outerGlow)"/>
+  <rect x="64" y="64" width="384" height="384" rx="94" fill="url(#iconBg)"/>
+  <g clip-path="url(#iconClip)">
+    <polygon points="64,64 290,64 170,448 64,448" fill="url(#glassSheen)"/>
+  </g>
+  <rect x="64" y="64" width="384" height="384" rx="94" stroke="url(#rimGrad)" stroke-width="5.2"/>
+  <ellipse cx="257.68" cy="168.39" rx="34" ry="44" fill="url(#wheelGlow)"/>
+
+  <g stroke="#3AE8A5" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M 245.05,117.84 C 226.09,126.27 202.51,135.53 185.66,144.8 C 182.29,159.96 183.13,181.87 184.39,197.03 C 185.66,215.56 191.55,232.41 191.55,249.26 C 192.4,272.01 177.23,294.75 176.39,322.55 C 174.71,362.15 207.56,394.16 249.68,394.16 C 296.86,394.16 335.61,356.25 335.61,305.7 C 336.45,269.48 333.08,246.73 331.82,221.46 C 331.4,187.76 332.24,161.65 328.03,144.8 C 310.34,134.69 288.43,125.42 270.32,117.84 L 270.32,186.92 C 270.32,193.24 264.42,197.03 257.68,197.03 C 250.95,197.03 245.05,193.24 245.05,186.92 L 245.05,117.84 Z"/>
+    <path d="M 189.45,144.8 C 191.13,176.81 196.61,210.51 202.93,239.15 C 205.45,248.0 210.51,250.95 219.35,250.95 L 301.07,250.95 C 309.92,250.95 315.81,248.0 318.34,239.15 C 323.39,213.04 325.92,179.34 326.34,144.8"/>
+    <path d="M 257.68,197.03 L 257.68,250.95"/>
+    <path d="M 185.15,203.77 C 180.77,206.72 180.77,222.3 182.79,236.62 C 183.64,241.26 186.67,242.69 190.54,241.0"/>
+    <path d="M 191.39,246.73 C 185.83,247.58 184.31,255.16 182.96,269.48 C 181.95,279.59 181.02,286.75 183.13,290.12"/>
+  </g>
+
+  <circle cx="257.68" cy="134.27" r="2.86" fill="#6BFFC7"/>
+  <rect x="249.89" y="148.59" width="15.58" height="39.59" rx="7.79" fill="url(#wheelFill)"/>
+</svg>
