@@ -1,0 +1,17 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller & Inno Setup build outputs
+build/
+dist/
+release/
+*.spec
+
+# Local logs & OS files
+debug.log
+.DS_Store
+Thumbs.db
